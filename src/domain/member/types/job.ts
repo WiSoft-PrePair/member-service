@@ -3,18 +3,9 @@ export const JOBS = [
   "BACKEND",
   "FRONTEND",
   "FULLSTACK",
-  "ANDROID",
-  "IOS",
-  "CROSS_PLATFORM",
-  "GAME_CLIENT",
-  "GAME_SERVER",
   "AI_ML",
-  "DATA_ENGINEER",
   "DEVOPS",
   "SECURITY",
-  "DBA",
-  "EMBEDDED",
-  "QA",
 ] as const;
 
 export type Job = (typeof JOBS)[number];
